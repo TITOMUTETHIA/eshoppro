@@ -112,7 +112,7 @@
                 Grid.Column="0"
                 Grid.ColumnSpan="2"
                 Style="{StaticResource ShippingAddressStyle}"
-                Text="SHIPPING ADDRESS" />
+                Text="SHIPPING ADDRESS☃︎" />
 
             <VerticalStackLayout
                 Grid.Row="7"
