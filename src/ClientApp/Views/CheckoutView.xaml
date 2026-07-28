@@ -148,7 +148,7 @@
                 BackgroundColor="Black"
                 Command="{Binding CheckoutCommand}"
                 CornerRadius="4"
-                Text="Place order" />
+                Text="Place order 🖤⃝🦋𓍯𓂃𓏧♡🫵🏻🫶🏻" />
         </Grid>
         <!--  INDICATOR  -->
         <ActivityIndicator
